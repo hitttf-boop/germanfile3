@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#12324f">
+  <meta name="description" content="GERMAN FILE — Learn German. Speak with Confidence. A nine-volume German course for Persian-speaking learners.">
+  <title>GERMAN FILE — Learn German. Speak with Confidence.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+
+  <header class="gf-header">
+    <div class="header-inner">
+      <a class="brand" href="#/home" aria-label="German File home">
+        <span class="brand-mark" aria-hidden="true"><span>G</span><span>F</span></span>
+        <span class="brand-type">
+          <strong>GERMAN FILE</strong>
+          <small>Learn German. Speak with Confidence.</small>
+        </span>
+      </a>
+
+      <div id="authBox" class="auth-box"></div>
+
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="mainNav" class="gf-nav" aria-label="Main navigation">
+        <a href="#/home" data-nav="home">HOME</a>
+        <a href="#/books" data-nav="books">STUDENT BOOK</a>
+        <a href="#/workbook" data-nav="workbook">WORKBOOK</a>
+        <a href="#/bank/grammar" data-nav="bank/grammar">GRAMMAR BANK</a>
+        <a href="#/bank/vocab" data-nav="bank/vocab">VOCABULARY BANK</a>
+        <a href="#/bank/pron" data-nav="bank/pron">PRONUNCIATION BANK</a>
+        <a href="#/skill/listening" data-nav="skill/listening">LISTENING</a>
+        <a href="#/skill/speaking" data-nav="skill/speaking">SPEAKING</a>
+        <a href="#/skill/reading" data-nav="skill/reading">READING</a>
+        <a href="#/skill/writing" data-nav="skill/writing">WRITING</a>
+        <a href="#/video" data-nav="video">VIDEO</a>
+        <a href="#/review" data-nav="review">REVIEW</a>
+        <a href="#/progress" data-nav="progress">PROGRESS</a>
+        <a href="#/tests" data-nav="tests">TESTS</a>
+        <a href="#/profile" data-nav="profile">PROFILE</a>
+        <a href="#/teacher" data-nav="teacher">TEACHER</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="gf-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>GERMAN FILE</strong>
+        <span>Learn German. Speak with Confidence.</span>
+      </div>
+      <p>Original educational content for Persian-speaking learners. Nine connected volumes · A1.1 → C1.2.</p>
+    </div>
+  </footer>
+
+  <button id="toTop" class="to-top" aria-label="Back to top" title="Back to top">↑</button>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/supabase-client.js"></script>
+  <script src="js/data-vol-0.js"></script>
+  <script src="js/data-vol-1.js"></script>
+  <script src="js/data-vol-2.js"></script>
+  <script src="js/data-vol-3.js"></script>
+  <script src="js/data-en.js"></script>
+  <script src="js/data-builder.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
